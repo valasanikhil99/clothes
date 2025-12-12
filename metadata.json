@@ -1,0 +1,5 @@
+{
+  "name": "clothes-shop",
+  "description": "A minimal full-stack clothing store scaffold with React, Node, Postgres, and Razorpay integration.",
+  "requestFramePermissions": []
+}
