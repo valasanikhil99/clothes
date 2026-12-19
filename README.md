@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Clothes Shop
 
-# Run and deploy your AI Studio app
+Clothing store starter project with a Vite frontend and a separate shop scaffold.
 
-This contains everything you need to run your app locally.
+The root app starts from [index.tsx](index.tsx). The [clothes-shop directory](clothes-shop/) contains the separate shop scaffold. The project design includes React, Node, PostgreSQL and Razorpay.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1P5q7RPGte9puHJhkMWMNjve9xi92X-s1
+## Scope
 
-## Run Locally
+The commands below apply to the root frontend. They do not provision a database or enable payments. For any checkout work, use a test account and sandbox payment credentials. Keep private keys out of browser code.
 
-**Prerequisites:**  Node.js
+## Run locally
 
+Install Node.js and npm, then run the following commands in a terminal.
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```sh
+git clone https://github.com/valasanikhil99/clothes.git
+cd clothes
+npm install
+npm run dev
+```
+
+Open the local URL printed in your terminal. Run `npm run build` to build the frontend and `npm run preview` to inspect the build.
+
+The original AI Studio setup references `GEMINI_API_KEY` in `.env.local`. For AI features, check how the app loads configuration before using a key. Never expose a private key in a client bundle.
